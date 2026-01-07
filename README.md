@@ -1,2 +1,27 @@
-# Face-Attendance-System
-This project implements a smart attendance system using face recognition technology. It captures facial images, generates face encodings, recognizes individuals in real time using a webcam, and automatically records attendance with date and time in a CSV file while preventing duplicate entries.
+# Face Recognition Attendance System
+
+A smart attendance system built using Python, OpenCV, and face recognition techniques.  
+The system automatically recognizes faces through a webcam and marks attendance in a CSV file with date and time.
+
+---
+
+## 🔹 Features
+- Face detection using OpenCV
+- Face recognition using AI-based face encodings
+- Automatic attendance marking
+- Prevents duplicate attendance on the same day
+- Stores attendance in CSV format
+- Real-time webcam recognition
+
+---
+
+## 🔹 Technologies Used
+- Python
+- OpenCV
+- face_recognition (dlib-based)
+- NumPy
+- Pandas
+
+---
+
+## 🔹 Project Structure
